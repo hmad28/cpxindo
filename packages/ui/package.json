@@ -1,0 +1,29 @@
+{
+    "name": "@cpxindo/ui",
+    "version": "1.0.0",
+    "private": true,
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts",
+        "./button": "./src/button.tsx",
+        "./input": "./src/input.tsx",
+        "./card": "./src/card.tsx",
+        "./badge": "./src/badge.tsx",
+        "./skeleton": "./src/skeleton.tsx",
+        "./spinner": "./src/spinner.tsx",
+        "./dialog": "./src/dialog.tsx",
+        "./drawer": "./src/drawer.tsx"
+    },
+    "dependencies": {
+        "@cpxindo/utils": "workspace:*"
+    },
+    "peerDependencies": {
+        "react": ">=18",
+        "react-dom": ">=18"
+    },
+    "devDependencies": {
+        "@types/react": "^19",
+        "@types/react-dom": "^19",
+        "typescript": "^5"
+    }
+}

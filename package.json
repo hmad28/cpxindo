@@ -1,0 +1,28 @@
+{
+  "name": "cpxindo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "turbo dev",
+    "dev:web": "turbo dev --filter=web",
+    "dev:admin": "turbo dev --filter=admin",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "db:push": "pnpm --filter=@cpxindo/db db:push",
+    "db:studio": "pnpm --filter=@cpxindo/db db:studio",
+    "db:generate": "pnpm --filter=@cpxindo/db db:generate",
+    "admin:create": "pnpm --filter @cpxindo/db exec node ../../scripts/create-admin.mjs",
+    "admin:check": "pnpm --filter @cpxindo/db exec node ../../scripts/check-admin-login.mjs",
+    "admin:seed-super": "pnpm --filter @cpxindo/db exec node scripts/seed-super-admin.mjs",
+    "admin:seed-dummy": "pnpm --filter @cpxindo/db exec node scripts/seed-dummy-super-admin.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.7.0",
+  "devDependencies": {
+    "turbo": "^2.8.1"
+  }
+}
